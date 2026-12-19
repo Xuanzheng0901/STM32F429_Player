@@ -19,7 +19,7 @@
 | 存储与连接 | SDIO、FatFs R0.16、USB Full Speed（UAC1） |
 | 运行环境 | FreeRTOS、STM32 HAL |
 
-板卡设计见 [Hardware](Hardware)，引脚、时钟和内存布局见 [外设配置](PERIPHERALS.md)。
+[板卡设计](Hardware) · [接线图与调试口](docs/wiring.md) · [外设配置与内存布局](docs/PERIPHERALS.md)
 
 ## 构建固件
 
